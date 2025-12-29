@@ -1,7 +1,5 @@
 # Dify: The LLM Operating System
 
-> *From prototype to production in hours, not weeks.*
-
 Dify represents a paradigm shift in how we build LLM applications. Rather than wrestling with fragmented toolchains (gluing together LangChain, vector databases, observability tools, and deployment pipelines), Dify consolidates the entire LLM application lifecycle into a unified, visual platform.
 
 The name itself hints at its philosophy: **"Define + Modify + AI"**, an iterative approach where AI applications evolve through continuous refinement rather than rigid upfront design.
